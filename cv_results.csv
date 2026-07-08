@@ -1,0 +1,6 @@
+Model,CV R2 (mean),CV R2 (std),CV RMSE (mean),CV MAE (mean)
+Linear Regression,0.9636,0.0012,1822.22,1452.58
+Ridge Regression,0.9636,0.0012,1822.25,1452.58
+Gradient Boosting,0.9634,0.0016,1827.83,1457.14
+XGBoost,0.963,0.0015,1838.35,1466.36
+Random Forest,0.9587,0.002,1940.7,1550.09
